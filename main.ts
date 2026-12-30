@@ -1,0 +1,1 @@
+const s=require('fs').readFileSync(0,'utf8');const L=s.split('\n');if(L[L.length-1]==='')L.pop(); const seen=new Set(),out=[];for(let i=L.length-1;i>=0;i--){if(!seen.has(L[i])){seen.add(L[i]);out.push(L[i])}} process.stdout.write(out.reverse().join('\n')+'\n');
